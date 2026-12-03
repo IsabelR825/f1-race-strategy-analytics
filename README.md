@@ -14,7 +14,7 @@ I created an interactive dashboard in Tableau Public to explore and compare diff
 
 [View the Interactive Dashboard](https://public.tableau.com:9443/views/2026MexicoCityGrandPrixStrategyAnalysis/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-![Race Strategy Dashboard](Dashboard 1.png)
+![Race Strategy Dashboard](Dashboard%201.png)
 
 The dashboard includes:
 
