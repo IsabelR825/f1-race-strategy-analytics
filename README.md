@@ -2,60 +2,75 @@
 
 ## Project Overview
 
-This project explores Formula 1 race performance and strategy using data collected from the [OpenF1 API](https://openf1.org/), focusing initially on the 2026 Mexico City Grand Prix.
+I started this project to combine my interests in statistics, data analytics, and Formula 1. Using data collected from the [OpenF1 API](https://openf1.org/), I began by analyzing the 2026 Mexico City Grand Prix.
 
-The dataset includes information on all 22 participating drivers and their respective constructors, including lap times, tire stints, pit stops, and race results.
+The project looks at all 22 drivers and their respective constructors, with a focus on lap times, tire strategies, pit stop timing, and overall race performance.
 
-The goal is to investigate how factors such as lap-time consistency, tire selection, and pit-stop strategy relate to race performance. While the initial dataset covers the entire grid, I plan to narrow the analysis to the top three finishers to better understand the differences in their race strategies and what may have contributed to their success.
+My goal is to better understand how different race strategies relate to driver performance and race outcomes. While my initial analysis covers the entire grid, I also want to look more closely at the top three finishers and eventually expand the project to analyze performance throughout an entire season.
+
+## Interactive Tableau Dashboard
+
+I created an interactive dashboard in Tableau Public to explore and compare different aspects of the race.
+
+[View the Interactive Dashboard](https://public.tableau.com:9443/views/2026MexicoCityGrandPrixStrategyAnalysis/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+![Race Strategy Dashboard](dashboard.png)
+
+The dashboard includes:
+
+- **Race Results:** Final race positions, constructors, and the number of laps completed by each driver, including drivers who did not finish.
+- **Race Pace Comparisons:** An interactive graph that allows users to select multiple drivers and compare their lap times throughout the race.
+- **Tire Strategy:** A visualization of the tire compounds used by each driver and the length of their individual stints.
+- **Pit Stop Timing:** A comparison of when each driver entered the pits throughout the race.
 
 ## Data Collection
 
-Race data is retrieved through the OpenF1 API using Python's `requests` library and organized into CSV files using `pandas`.
+I collected the race data through the OpenF1 API using Python's `requests` library and used `pandas` to organize the data into CSV files for further analysis and visualization.
 
 The collected datasets include:
 
 - **Drivers:** Driver information and constructor affiliations.
 - **Laps:** Individual lap times and sector performance.
-- **Stints:** Tire compounds and the number of laps completed on each set.
+- **Stints:** Tire compounds and stint lengths.
 - **Pit Stops:** Pit-lane events and timing information.
 - **Session Results:** Final race classifications.
 - **Constructors:** Driver-to-team relationships extracted from the drivers dataset.
 
-The data collection script is located in `scripts/data_download.py`, and the downloaded datasets are stored in `data/raw/`.
+The data collection script can be found in `scripts/data_download.py`, and the original datasets are stored in `data/raw/`.
 
 ## Tools & Technologies
 
-- **Python:** Data collection, processing, and statistical analysis
-- **Pandas:** Data manipulation and organization
+- **Python:** Data collection and processing
+- **Pandas:** Data cleaning and manipulation
 - **Requests:** API integration
-- **Tableau Public:** Planned interactive dashboards and visualizations
+- **Tableau Public:** Interactive data visualization
 - **Git & GitHub:** Version control and project documentation
 
 ## Future Development
 
 ### 1. Podium Finishers: Race Strategy Comparison
 
-The next stage will focus on comparing the top three finishers at the 2026 Mexico City Grand Prix.
+For the next stage of this project, I want to focus more specifically on the top three finishers of the 2026 Mexico City Grand Prix: Max Verstappen, Lewis Hamilton, and Kimi Antonelli.
 
-I plan to examine differences in lap-time consistency, tire compound selection, stint lengths, pit-stop timing, and overall race pace to identify patterns that may help explain each driver's performance.
+I plan to use statistical methods to compare their lap-time consistency and examine how differences in tire management and pit stop timing may have contributed to their overall performance.
 
 ### 2. Kimi Antonelli: Road to the World Championship
 
-I also plan to expand the project beyond a single Grand Prix by analyzing Kimi Antonelli's performance and race strategies throughout the 2026 season.
+I'm particularly interested in expanding this project to analyze Kimi Antonelli's performance throughout the 2026 season.
 
-This analysis will investigate whether his approach to tire management, pit-stop timing, and race consistency remained relatively stable or changed over the course of the season, particularly in the races leading up to his championship result.
+I want to explore whether his race strategies remained consistent throughout the season or whether they changed as he progressed toward winning the championship.
 
-Comparing Antonelli's performance with his Mercedes teammate, George Russell, may also provide additional context for understanding differences in race strategy and performance within the same constructor.
+I would also like to compare his performance with that of his Mercedes teammate, George Russell, to better understand how race strategies and performance can differ between drivers within the same constructor.
 
-### 3. Interactive Data Visualization
+### 3. Expanding the Analysis
 
-I plan to develop an interactive Tableau dashboard to visualize driver performance, race strategy comparisons, and season-long trends.
+As I continue working on this project, I plan to incorporate more statistical analysis and expand my Tableau visualizations to include comparisons across multiple Grand Prix events.
 
-The dashboard will allow users to explore relationships between lap times, tire strategies, pit stops, and race outcomes.
+Eventually, I'd like to use historical race data to identify broader patterns in race strategy and explore how these patterns relate to driver performance.
 
 ## Data Source
 
-[OpenF1 API](https://openf1.org/) — An open-source API providing Formula 1 timing, telemetry, and race session data.
+[OpenF1 API](https://openf1.org/) — open-source API that provides Formula 1 timing and race session data.
 
 ## Running the Project
 
