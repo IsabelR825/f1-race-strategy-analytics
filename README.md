@@ -26,18 +26,22 @@ The final dataset used for statistical modeling included 1,099 lap observations:
 - 835 soft tire laps
 - 264 medium tire laps
 
-## Exploratory Data Analysis
+## Exploratory Data Analysis & Tableau Dashboard
 
-I created a series of visualizations in Tableau to explore how race strategies differed across the grid.
+I created an interactive Tableau dashboard to explore race performance and strategy across all 22 drivers. I wanted to better understand how teams approached the race and how their strategies differed from one another.
 
-The visualizations focus on:
+The dashboard includes:
 
 - Tire compound selection and stint lengths
 - Pit-stop frequency and timing
-- Lap-time performance and consistency
-- Final race results
+- Lap-time performance throughout the race
+- Driver consistency and final race results
 
-These helped me identify differences in driver performance and better understand how teams approached their tire and pit-stop strategies throughout the race.
+The dashboard allows users to visually compare drivers and explore differences in race strategy. It also served as a starting point for my statistical analysis, where I took a closer look at the relationship between tire age and lap performance.
+
+[View Interactive Dashboard](https://public.tableau.com/app/profile/isabel.rosero/viz/2026MexicoCityGrandPrixStrategyAnalysis/Dashboard1)
+
+![Formula 1 Race Strategy Dashboard](Dashboard%201.png)
 
 ## Statistical Analysis
 
@@ -85,4 +89,4 @@ The full statistical analysis can be found in [statistical_analysis.R](scripts/s
 
 ## Next Steps
 
-I'd like to eventually apply this analysis to other Grand Prix races to see whether the relationship between tire age and lap performance remains consistent across different circuits.
+I'd like to eventually apply this analysis to a few other Grand Prix races to see whether the relationship between tire age and lap performance remains consistent across different circuits.
